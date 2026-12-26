@@ -1,0 +1,8 @@
+{
+ "itemGroup.drillmods": "Модули бура",
+ "drillmods.slots": "Модули: %s/%s",
+ "item.drillmods.magnet": "Модуль: магнит",
+ "item.drillmods.tank": "Модуль: экономный бак",
+ "item.drillmods.wide": "Модуль: копка 5×5",
+ "item.drillmods.slot": "Улучшение: +1 слот"
+}

@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BRB",
+  "RCR",
+  "BRB"
+ ],
+ "key": {
+  "B": {
+   "item": "create:brass_ingot"
+  },
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "C": {
+   "item": "minecraft:netherite_ingot"
+  }
+ },
+ "result": {
+  "item": "drillmods:slot"
+ }
+}
