@@ -1,0 +1,11 @@
+{
+ "itemGroup.drillmods": "Модули бура",
+ "drillmods.slots": "Модули: %s/%s",
+ "item.drillmods.magnet": "Модуль: магнит",
+ "item.drillmods.tank": "Модуль: большой бак",
+ "item.drillmods.wide": "Модуль: копка 5×5",
+ "item.drillmods.slot": "Улучшение: +1 слот",
+ "item.drillmods.smelt": "Модуль: автоплавка",
+ "item.drillmods.fortune3": "Модуль: удача III",
+ "item.drillmods.fortune5": "Модуль: удача V"
+}

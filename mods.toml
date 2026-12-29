@@ -1,0 +1,14 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="drillmods"
+version="0.3.0"
+displayName="Drill Modules"
+description="Modules for the Portable Drill"
+[[dependencies.drillmods]]
+modId="create_sa"
+mandatory=true
+versionRange="[2.1.5,)"
+ordering="AFTER"
+side="BOTH"
